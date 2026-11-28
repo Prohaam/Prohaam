@@ -30,8 +30,7 @@ INFO = [
     ("- Contact", ""),
     ("X", "@RadioBossfight"),
     ("Portfolio", f"github.com/{USER}/portfolio"),
-    ("- GitHub Stats", ""),
-    ("STATS", ""),
+    ("PromptBase", "promptbase.com/profile/proham"),
 ]
 
 THEMES = {
