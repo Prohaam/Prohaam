@@ -28,6 +28,7 @@ INFO = [
     ("Building.Also", "Claude skills that check their own claims"),
     ("Content", "Radio BossFight, Deadlock lore shorts"),
     ("- Contact", ""),
+    ("X", "@RadioBossfight"),
     ("GitHub", f"github.com/{USER}"),
     ("- GitHub Stats", ""),
     ("STATS", ""),
