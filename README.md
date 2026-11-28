@@ -1,5 +1,6 @@
 <img alt="Prohaam: Prompt Engineer and AI Agent Builder. Python, JavaScript, MQL5. Building EdgeJournal and Claude skills." src="dark.svg">
 
 <p>
+  <a href="https://github.com/Prohaam/portfolio"><img alt="Portfolio: 10 projects" src="https://img.shields.io/badge/Portfolio-10_projects-f2b544?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://x.com/RadioBossfight"><img alt="X: @RadioBossfight" src="https://img.shields.io/badge/X-@RadioBossfight-000000?style=flat-square&logo=x&logoColor=white"></a>
 </p>

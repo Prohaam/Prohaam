@@ -29,7 +29,7 @@ INFO = [
     ("Content", "Radio BossFight, Deadlock lore shorts"),
     ("- Contact", ""),
     ("X", "@RadioBossfight"),
-    ("GitHub", f"github.com/{USER}"),
+    ("Portfolio", f"github.com/{USER}/portfolio"),
     ("- GitHub Stats", ""),
     ("STATS", ""),
 ]
